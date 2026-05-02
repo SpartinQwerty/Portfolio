@@ -1,0 +1,71 @@
+[
+    {
+        "id": "1",
+        "name": "Craigslist Redesign",
+        "description": "A redesign of the Craigslist platform with improved user experience and modern features",
+        "date": "April 2026",
+        "overview": "Redesigned the Craigslist platform to improve usability, accessibility, and overall user experience.",
+        "designProcess": [
+            {
+                "type": "text",
+                "content": "Craigslist's interface was cluttered and difficult to navigate on mobile and ever desktop. Users spent too long finding listings and stuggled with overall navigation and focus."
+            },
+            {
+                "type": "text",
+                "content": "Analyzed the original Craigslist design and found that the page had poor search filters, no optimization for mobile, cluttered layout, and poorly used white space"
+            },
+            {
+                "type": "text",
+                "content": "The design was mobile first focused with card based listings, simplified post creation, and intuitive navigation"
+            },
+            {
+                "type": "text",
+                "content": "Created an initial sketch to plan the overall layout of the main pages. Feedback from testers changed our design significantly, such as the integration of the home and new post buttons into the header as well as lack of information being displayed for listings."
+            },
+            {
+                "type": "image",
+                "src": "assets/images/craigslist/Capstone_assignment_3_1.jpg",
+                "alt": "Initial wireframe sketch showing layout structure"
+            },
+            {
+                "type": "text",
+                "content": "With the feedback from the initial design we moved onto the creation of a wireframe for a more in depth look at the design. Feedback from testers was that the design was much more modern and easier to navigate, but there were still some issues with the search filters and the overall layout of the listing cards."
+            },
+            {
+                "type": "image",
+                "src": "assets/images/craigslist/Home Page Desktop.png",
+                "alt": "Home page desktop view showing the refined design"
+            },
+            {
+                "type": "text",
+                "content": "With the feedback addressed, users were able to navigate the site more efficiently and found the search filters more intuitive allowing for polishing of the overall visuals of the page."
+            },
+            {
+                "type": "image",
+                "src": "assets/images/craigslist/Figma_home_final.png",
+                "alt": "Figma wireframe showing refined layout with design iterations"
+            },
+            {
+                "type": "text",
+                "content": "With the polishing of the design we desided to remain with a neutral white background with a purple accent color to give the site a more modern and clean look. The listing cards were also redesigned to be more visually appealing and easier to read."
+            },
+            {
+                "type": "text",
+                "content": "Having finished the design and layout, we moved onto the creation of an HTML/Javasript based site to hold the project"
+            },
+            {
+                "type": "image",
+                "src": "assets/images/craigslist/HTML_home_final.png",
+                "alt": "Final design implementation showing the redesigned Craigslist interface"
+            },
+            {
+                "type": "text",
+                "content": "The site was now finished and is able to be viewed using the link below"
+            }
+        ],
+        "features": ["Search with recommendations", "Responsive Design", "Easy post creation", "Card based listings", "Mobile focused design", "Darkmode"],
+        "technologies": ["HTML", "CSS", "JavaScript", "Figma"],
+        "projectLink": "https://spartinqwerty.github.io/4390-Craigslist/",
+        "lessonsLearned": "Mobile first is a must for modern web design as a lot of users will use a mobile device. User feedback is crucial for improving the design and user experience. A clean and modern design can significantly enhance the usability of a platform."
+    }
+]
